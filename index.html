@@ -3,12 +3,12 @@
 <head>
     <title>Color Control Panel</title>
     <style>
-        /* This makes the page look clean */
+        
         body {
             text-align: center;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             padding-top: 50px;
-            transition: background-color 0.4s ease; /* Smooth transition */
+            transition: background-color 0.4s ease; 
             background-color: #f0f0f0;
         }
 
@@ -22,7 +22,7 @@
 
         h1 { color: #333; }
 
-        /* Button styling */
+       
         button {
             padding: 12px 25px;
             margin: 10px;
@@ -36,10 +36,10 @@
         }
 
         button:hover {
-            transform: scale(1.1); /* Makes button pop when touched */
+            transform: scale(1.1); 
         }
 
-        /* Specific colors for buttons */
+       
         .btn-red { background-color: #ff4d4d; }
         .btn-blue { background-color: #3399ff; }
         .btn-green { background-color: #4CAF50; }
@@ -50,7 +50,7 @@
 <body id="myBody">
 
     <div class="container">
-        <h1>Theme Picker</h1>
+        <h1>Ali's Theme Picker</h1>
         <p>Choose a color for your background:</p>
 
         <button class="btn-red" onclick="setTheme('#ff4d4d')">Red</button>
@@ -64,13 +64,13 @@
     </div>
 
     <script>
-        // FUNCTION 1: Sets a specific color
+        
         function setTheme(userColor) {
             document.getElementById("myBody").style.backgroundColor = userColor;
             console.log("Color changed to: " + userColor);
         }
 
-        // FUNCTION 2: Resets the color
+        
         function resetTheme() {
             document.getElementById("myBody").style.backgroundColor = "#f0f0f0";
             alert("Background has been reset!");
